@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zendor — Agence Marketplace | Gestion Amazon, Zalando, Cdiscount</title>
+<meta name="description" content="Zendor est l'agence marketplace qui prend en charge l'intégralité de votre gestion vendeur : catalogue, flux, publicité, SAV, négociations. France & Europe.">
+<meta name="keywords" content="agence marketplace, gestion Amazon, Zalando, Cdiscount, Fnac, ManoMano, marketplace France, agence e-commerce, gestion vendeur marketplace, Amazon Ads, retail media">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Zendor Agency">
+<link rel="canonical" href="https://www.zendor-agency.com/">
+
+<!-- Open Graph (réseaux sociaux) -->
+<meta property="og:title" content="Zendor — Agence Marketplace | Gestion Amazon, Zalando, Cdiscount">
+<meta property="og:description" content="Zendor prend en charge l'intégralité de votre opérationnel vendeur sur les marketplaces. Audit gratuit, sans engagement.">
+<meta property="og:url" content="https://www.zendor-agency.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zendor — Agence Marketplace">
+<meta name="twitter:description" content="Gestion complète de votre activité marketplace : Amazon, Zalando, Cdiscount et +15 plateformes. Audit gratuit.">
+
+<!-- Sitemap -->
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+<!-- Schema.org (données structurées pour Google) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Zendor Agency",
+  "description": "Agence spécialisée dans la gestion opérationnelle des vendeurs sur les marketplaces. Amazon, Zalando, Cdiscount, Fnac, ManoMano et plus de 15 plateformes en France et Europe.",
+  "url": "https://www.zendor-agency.com",
+  "email": "contact@zendor-agency.com",
+  "areaServed": ["France", "Europe"],
+  "serviceType": ["Gestion Marketplace", "Amazon Ads", "Retail Media", "Développement Commercial"],
+  "knowsLanguage": "fr"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bx:#8B1A2F;
+  --bx-light:#f5eced;
+  --bx-mid:#c0394f;
+  --dark:#0f0a0b;
+  --beige:#F9F5F1;
+  --beige2:#f2ece6;
+  --text:#1a1a1a;
+  --muted:#777;
+  --border:#e8e2db;
+  --white:#ffffff;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(15,10,11,0.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 3rem;border-bottom:1px solid rgba(255,255,255,0.06);transition:background 0.3s}
+.logo{font-family:'Playfair Display',serif;font-weight:800;font-size:1.25rem;color:#fff;letter-spacing:-0.02em;text-decoration:none;transition:opacity 0.2s}
+.logo:hover{opacity:0.85}
+.logo span{color:var(--bx)}
+.nav-links{display:flex;gap:2.5rem;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:rgba(255,255,255,0.6);font-size:0.8rem;font-weight:400;letter-spacing:0.07em;text-transform:uppercase;transition:color 0.2s;position:relative}
+.nav-links > li > a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--bx);transition:width 0.25s}
+.nav-links > li:not(.nav-dropdown):hover > a::after{width:100%}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:var(--bx);color:#fff;padding:0.6rem 1.5rem;border-radius:100px;font-size:0.875rem;font-weight:500;text-decoration:none;transition:all 0.25s;white-space:nowrap;box-shadow:0 2px 12px rgba(139,26,47,0.35)}
+.nav-cta:hover{background:var(--bx-mid);box-shadow:0 4px 20px rgba(139,26,47,0.5);transform:translateY(-1px)}
+.nav-dropdown{position:relative}
+.nav-dropdown > a{display:flex;align-items:center;gap:0.35rem;position:relative}
+.nav-dropdown > a::after{content:'▾';font-size:0.65rem;opacity:0.6;transition:transform 0.2s;margin-top:1px;position:static;width:auto;height:auto;background:none}
+.nav-dropdown > a::before{content:'';position:absolute;bottom:-12px;left:0;right:0;height:12px}
+.nav-dropdown:hover > a{color:#fff}
+.nav-dropdown:hover > a::after{transform:rotate(180deg)}
+.dropdown-menu{position:absolute;top:100%;left:50%;transform:translateX(-50%);background:rgba(20,12,13,0.97);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:0.75rem 0.5rem 0.5rem;min-width:240px;opacity:0;visibility:hidden;transition:opacity 0.2s;z-index:200;box-shadow:0 20px 40px rgba(0,0,0,0.4)}
+.nav-dropdown:hover .dropdown-menu{opacity:1;visibility:visible}
+.dropdown-menu a{display:flex;align-items:center;gap:0.6rem;padding:0.65rem 1rem;color:rgba(255,255,255,0.6);font-size:0.78rem;text-decoration:none;border-radius:8px;letter-spacing:0.05em;text-transform:uppercase;transition:background 0.15s,color 0.15s;white-space:nowrap;position:static}
+.dropdown-menu a::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--bx);flex-shrink:0;opacity:0;transition:opacity 0.15s;position:static}
+.dropdown-menu a:hover{background:rgba(255,255,255,0.06);color:#fff}
+.dropdown-menu a:hover::before{opacity:1}
+
+/* HERO */
+.hero{padding:10rem 3rem 6rem;text-align:center;background:var(--white);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:800px;height:600px;background:radial-gradient(ellipse at center,rgba(139,26,47,0.06) 0%,transparent 70%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent)}
+.hero-tag{display:inline-block;background:var(--bx-light);color:var(--bx);border:1px solid rgba(139,26,47,0.2);padding:0.4rem 1.1rem;border-radius:100px;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:2rem;font-weight:500;animation:fadeDown 0.6s ease both}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5.5vw,4.2rem);font-weight:800;color:var(--text);line-height:1.08;letter-spacing:-0.03em;max-width:820px;margin:0 auto 1.5rem;animation:fadeDown 0.6s 0.1s ease both}
+.hero h1 em{font-style:normal;color:var(--bx)}
+.hero p{color:var(--muted);font-size:1.1rem;font-weight:300;max-width:560px;margin:0 auto 2.5rem;line-height:1.75;animation:fadeDown 0.6s 0.2s ease both}
+.hero-btn{display:inline-block;background:var(--bx);color:#fff;padding:0.9rem 2.4rem;border-radius:100px;font-weight:500;font-size:0.95rem;text-decoration:none;transition:all 0.25s;box-shadow:0 4px 16px rgba(139,26,47,0.3);animation:fadeDown 0.6s 0.3s ease both}
+.hero-btn:hover{background:var(--bx-mid);box-shadow:0 8px 28px rgba(139,26,47,0.45);transform:translateY(-2px)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+
+/* MARQUEE */
+.marquee-wrap{background:var(--beige);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.2rem 0;overflow:hidden}
+.marquee{display:flex;gap:3rem;animation:marquee 28s linear infinite;width:max-content}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee-wrap:hover .marquee{animation-play-state:paused}
+.mp{font-family:'Playfair Display',serif;font-weight:700;font-size:0.9rem;color:#bbb;letter-spacing:0.05em;text-transform:uppercase;white-space:nowrap;transition:color 0.2s;cursor:default}
+.mp:hover{color:var(--bx)}
+.dot{color:#ddd}
+
+/* STATS */
+.stats{padding:4.5rem 3rem;background:var(--white);border-bottom:1px solid var(--border)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:1.5rem 2rem;border-right:1px solid var(--border);transition:background 0.25s;cursor:default}
+.stat:last-child{border-right:none}
+.stat:hover{background:var(--beige)}
+.stat-num{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:800;color:var(--bx);letter-spacing:-0.03em;line-height:1;margin-bottom:0.5rem;transition:transform 0.25s}
+.stat:hover .stat-num{transform:scale(1.04)}
+.stat-label{font-size:0.9rem;color:var(--muted);font-weight:300;line-height:1.5}
+
+/* POURQUOI */
+.pourquoi{padding:6rem 3rem;background:var(--beige);position:relative;overflow:hidden}
+.pourquoi::before{content:'';position:absolute;right:-100px;top:50%;transform:translateY(-50%);width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(139,26,47,0.04),transparent 70%);pointer-events:none}
+.section-tag{font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--bx);font-weight:500;margin-bottom:0.75rem;display:flex;align-items:center;gap:0.5rem}
+.section-tag::before{content:'+'}
+.pourquoi-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1100px;margin:0 auto}
+.pourquoi-left h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;line-height:1.15;letter-spacing:-0.02em;margin-bottom:1.5rem}
+.pourquoi-left h2 strong{color:var(--bx);font-weight:800}
+.pill-list{display:flex;flex-direction:column;gap:0.75rem;margin-bottom:2rem}
+.pill{background:rgba(139,26,47,0.06);border:1px solid rgba(139,26,47,0.12);padding:0.65rem 1.1rem;border-radius:100px;font-size:0.9rem;color:var(--text);display:flex;align-items:center;gap:0.6rem;transition:all 0.2s}
+.pill:hover{background:rgba(139,26,47,0.1);border-color:rgba(139,26,47,0.25);transform:translateX(4px)}
+.pill::before{content:'•';color:var(--bx);font-size:1.2rem}
+.pourquoi-btn{display:inline-block;background:var(--bx);color:#fff;padding:0.8rem 2rem;border-radius:100px;font-weight:500;font-size:0.9rem;text-decoration:none;transition:all 0.25s;box-shadow:0 4px 14px rgba(139,26,47,0.28)}
+.pourquoi-btn:hover{background:var(--bx-mid);box-shadow:0 8px 24px rgba(139,26,47,0.42);transform:translateY(-2px)}
+.pourquoi-right{background:var(--white);border-radius:20px;padding:2.5rem;border:1px solid var(--border);box-shadow:0 4px 24px rgba(0,0,0,0.04);transition:box-shadow 0.3s,transform 0.3s}
+.pourquoi-right:hover{box-shadow:0 12px 40px rgba(0,0,0,0.08);transform:translateY(-3px)}
+.pourquoi-right h3{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;margin-bottom:1rem;letter-spacing:-0.01em}
+.pourquoi-right p{color:var(--muted);font-size:0.95rem;font-weight:300;line-height:1.7}
+
+/* ACCOMPAGNEMENT */
+.accompagnement{padding:6rem 3rem;background:var(--white)}
+.section-header{text-align:center;margin-bottom:3.5rem}
+.section-header h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-0.02em;line-height:1.15;margin-bottom:1rem}
+.section-header p{color:var(--muted);font-size:1rem;font-weight:300;max-width:520px;margin:0 auto;line-height:1.7}
+.acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;max-width:900px;margin:0 auto}
+.acc-card{border:1.5px solid var(--border);border-radius:20px;padding:2.5rem;transition:all 0.3s;cursor:default;position:relative;overflow:hidden}
+.acc-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(139,26,47,0.03),transparent);opacity:0;transition:opacity 0.3s}
+.acc-card:hover{border-color:var(--bx);transform:translateY(-6px);box-shadow:0 16px 48px rgba(139,26,47,0.1)}
+.acc-card:hover::before{opacity:1}
+.acc-icon{width:48px;height:48px;background:var(--bx-light);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;transition:transform 0.3s}
+.acc-card:hover .acc-icon{transform:scale(1.1)}
+.acc-icon svg{width:24px;height:24px;stroke:var(--bx);fill:none;stroke-width:2}
+.acc-card h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;margin-bottom:0.75rem;letter-spacing:-0.01em}
+.acc-card p{color:var(--muted);font-size:0.9rem;font-weight:300;line-height:1.7}
+
+/* EXPERTISES */
+.expertises{padding:6rem 3rem;background:var(--beige)}
+.exp-tabs{display:flex;gap:0.5rem;margin-bottom:3rem;flex-wrap:wrap}
+.exp-tab{padding:0.6rem 1.3rem;border-radius:100px;font-size:0.85rem;font-weight:400;cursor:pointer;border:1px solid var(--border);background:var(--white);color:var(--muted);transition:all 0.2s}
+.exp-tab:hover{border-color:rgba(139,26,47,0.3);color:var(--bx)}
+.exp-tab.active{background:var(--bx);color:#fff;border-color:var(--bx);box-shadow:0 4px 14px rgba(139,26,47,0.3)}
+.exp-content{display:none}
+.exp-content.active{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.exp-left h3{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:1.25rem;line-height:1.2}
+.exp-left p{color:var(--muted);font-size:0.95rem;font-weight:300;line-height:1.75;margin-bottom:1rem}
+.exp-list{list-style:none;display:flex;flex-direction:column;gap:0.5rem;margin-bottom:1.5rem}
+.exp-list li{font-size:0.9rem;color:var(--text);display:flex;align-items:flex-start;gap:0.6rem;line-height:1.5;padding:0.4rem 0;border-bottom:1px solid transparent;transition:border-color 0.2s}
+.exp-list li:hover{border-color:var(--border)}
+.exp-list li::before{content:'→';color:var(--bx);flex-shrink:0;margin-top:1px;transition:transform 0.2s}
+.exp-list li:hover::before{transform:translateX(3px)}
+.exp-link{display:inline-flex;align-items:center;gap:0.5rem;color:var(--bx);font-size:0.9rem;font-weight:500;text-decoration:none;border-bottom:1px solid rgba(139,26,47,0.3);padding-bottom:2px;transition:all 0.2s}
+.exp-link:hover{border-color:var(--bx);gap:0.8rem}
+.exp-right{background:var(--white);border-radius:20px;padding:2rem;border:1px solid var(--border);box-shadow:0 4px 24px rgba(0,0,0,0.04)}
+.exp-stat{font-family:'Playfair Display',serif;font-size:3rem;font-weight:800;color:var(--bx);letter-spacing:-0.03em;line-height:1}
+.exp-stat-label{font-size:0.9rem;color:var(--muted);margin-top:0.4rem;font-weight:300}
+.exp-divider{height:1px;background:var(--border);margin:1.5rem 0}
+
+/* METHODE */
+.methode{padding:6rem 3rem;background:var(--white)}
+.steps{display:flex;flex-direction:column;gap:0;max-width:800px;margin:3rem auto 0}
+.step{display:flex;gap:2.5rem;padding:2.5rem 0;border-bottom:1px solid var(--border);align-items:flex-start;transition:background 0.2s;border-radius:4px;padding-left:0.5rem;margin-left:-0.5rem}
+.step:last-child{border-bottom:none}
+.step:hover{background:var(--beige)}
+.step-num{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:800;color:var(--bx-light);line-height:1;flex-shrink:0;min-width:70px;letter-spacing:-0.03em;transition:color 0.25s}
+.step:hover .step-num{color:rgba(139,26,47,0.2)}
+.step-body h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;margin-bottom:0.6rem;letter-spacing:-0.01em}
+.step-body p{color:var(--muted);font-size:0.9rem;font-weight:300;line-height:1.7}
+
+/* MARKETPLACES */
+.marketplaces{padding:6rem 3rem;background:var(--beige)}
+.mp-grid{display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:2.5rem}
+.mp-badge{background:var(--white);border:1px solid var(--border);padding:0.65rem 1.4rem;border-radius:100px;font-family:'Playfair Display',serif;font-size:0.85rem;font-weight:600;color:var(--muted);transition:all 0.25s;cursor:default;position:relative}
+.mp-badge:hover{border-color:var(--bx);color:var(--bx);background:var(--bx-light);transform:translateY(-4px);box-shadow:0 6px 18px rgba(139,26,47,0.15)}
+.mp-tooltip{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;padding:0.75rem 1rem;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:0.78rem;font-weight:300;line-height:1.55;width:220px;text-align:left;opacity:0;visibility:hidden;transition:opacity 0.2s,transform 0.2s;transform:translateX(-50%) translateY(4px);pointer-events:none;z-index:50;box-shadow:0 8px 24px rgba(0,0,0,0.25)}
+.mp-tooltip::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--dark)}
+.mp-badge:hover .mp-tooltip{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.mp-tooltip strong{display:block;color:var(--bx);font-weight:500;font-size:0.8rem;margin-bottom:0.3rem;font-family:'Playfair Display',serif}
+
+/* CTA FINAL */
+.cta-final{margin:3rem;border-radius:24px;background:var(--bx);padding:5rem 3rem;text-align:center;position:relative;overflow:hidden}
+.cta-final::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:rgba(255,255,255,0.04);pointer-events:none}
+.cta-final::after{content:'';position:absolute;bottom:-80px;left:-60px;width:300px;height:300px;border-radius:50%;background:rgba(0,0,0,0.08);pointer-events:none}
+.cta-final .section-tag{color:rgba(255,255,255,0.5);justify-content:center}
+.cta-final h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:800;color:#fff;letter-spacing:-0.02em;line-height:1.1;margin-bottom:1rem;margin-top:0.5rem;position:relative;z-index:1}
+.cta-final > p{color:rgba(255,255,255,0.7);font-size:1rem;font-weight:300;margin-bottom:2.5rem;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7;position:relative;z-index:1}
+.contact-form{max-width:540px;margin:0 auto;text-align:left;position:relative;z-index:1}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-group{display:flex;flex-direction:column;gap:0.4rem;margin-bottom:1rem}
+.form-group label{font-size:0.75rem;font-weight:500;color:rgba(255,255,255,0.6);letter-spacing:0.06em;text-transform:uppercase}
+.form-group input,.form-group select,.form-group textarea{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:10px;padding:0.8rem 1rem;font-size:0.9rem;font-family:'DM Sans',sans-serif;color:#fff;outline:none;transition:all 0.2s;width:100%}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,0.3)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:rgba(255,255,255,0.45);background:rgba(255,255,255,0.12)}
+.form-group select{appearance:none;cursor:pointer;color:#fff}
+.form-group select option{color:var(--text);background:#fff}
+.form-group textarea{resize:vertical;min-height:120px}
+.btn-submit{width:100%;background:#fff;color:var(--bx);padding:1rem;border-radius:100px;font-weight:500;font-size:0.95rem;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;margin-top:0.5rem;transition:all 0.25s;box-shadow:0 4px 16px rgba(0,0,0,0.15)}
+.btn-submit:hover{background:var(--beige);box-shadow:0 8px 28px rgba(0,0,0,0.2);transform:translateY(-1px)}
+
+/* FOOTER */
+footer{background:var(--dark);color:#fff;padding:4rem 3rem 0}
+.footer-main{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:4rem;padding-bottom:3.5rem;border-bottom:1px solid rgba(255,255,255,0.08)}
+.footer-brand{}
+.footer-logo{font-family:'Playfair Display',serif;font-weight:800;font-size:1.4rem;color:#fff;display:inline-block;margin-bottom:1rem;letter-spacing:-0.02em}
+.footer-logo span{color:var(--bx)}
+.footer-slogan{color:rgba(255,255,255,0.5);font-size:0.9rem;font-weight:300;line-height:1.7;max-width:260px;margin-bottom:1.75rem}
+.footer-cta{display:inline-block;background:var(--bx);color:#fff;padding:0.7rem 1.6rem;border-radius:100px;font-size:0.875rem;font-weight:500;text-decoration:none;transition:all 0.25s;box-shadow:0 4px 14px rgba(139,26,47,0.35)}
+.footer-cta:hover{background:var(--bx-mid);transform:translateY(-2px);box-shadow:0 8px 24px rgba(139,26,47,0.45)}
+.footer-section-title{font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);font-weight:500;margin-bottom:1.25rem}
+.footer-contact-list{display:flex;flex-direction:column;gap:0.75rem}
+.footer-contact-item{display:flex;align-items:flex-start;gap:0.6rem;color:rgba(255,255,255,0.6);font-size:0.875rem;font-weight:300;text-decoration:none;transition:color 0.2s;line-height:1.5}
+.footer-contact-item:hover{color:#fff}
+.footer-contact-item svg{width:15px;height:15px;stroke:var(--bx);fill:none;stroke-width:2;flex-shrink:0;margin-top:2px}
+.footer-nav-list{display:flex;flex-direction:column;gap:0.6rem;list-style:none}
+.footer-nav-list a{color:rgba(255,255,255,0.55);font-size:0.875rem;font-weight:300;text-decoration:none;transition:all 0.2s;display:inline-flex;align-items:center;gap:0.4rem}
+.footer-nav-list a::before{content:'';width:0;height:1px;background:var(--bx);transition:width 0.25s}
+.footer-nav-list a:hover{color:#fff;padding-left:4px}
+.footer-nav-list a:hover::before{width:12px}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;flex-wrap:wrap;gap:0.75rem}
+.footer-bottom p{font-size:0.8rem;color:rgba(255,255,255,0.3);font-weight:300}
+.footer-bottom-links{display:flex;gap:1.5rem}
+.footer-bottom-links a{font-size:0.8rem;color:rgba(255,255,255,0.3);text-decoration:none;transition:color 0.2s}
+.footer-bottom-links a:hover{color:rgba(255,255,255,0.7)}
+
+/* QUI SOMMES NOUS */
+.qui-sommes{padding:6rem 3rem;background:var(--white);border-bottom:1px solid var(--border)}
+.qui-sommes .section-tag{color:var(--bx)}
+.qui-sommes h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-0.02em;line-height:1.15;margin-bottom:2.5rem;color:var(--text)}
+.qui-content{display:grid;grid-template-columns:1fr 300px;gap:4rem;align-items:start}
+.qui-text > p{color:var(--muted);font-size:0.95rem;font-weight:300;line-height:1.8;margin-bottom:1.25rem}
+.qui-text > p strong{color:var(--text);font-weight:500}
+.qui-problems{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.qui-problem{display:flex;gap:1.25rem;align-items:flex-start;padding:1.5rem;border-bottom:1px solid var(--border);transition:all 0.25s;cursor:default}
+.qui-problem:last-child{border-bottom:none}
+.qui-problem:hover{background:var(--beige);padding-left:2rem}
+.qui-problem-icon{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:800;color:var(--bx);flex-shrink:0;line-height:1;min-width:28px}
+.qui-problem h4{font-family:'Playfair Display',serif;font-size:0.95rem;font-weight:700;color:var(--text);margin-bottom:0.3rem}
+.qui-problem p{color:var(--muted);font-size:0.875rem;font-weight:300;line-height:1.65;margin:0}
+.qui-conclusion{background:var(--bx-light);border:1px solid rgba(139,26,47,0.15);border-radius:14px;padding:1.5rem;margin-top:1.5rem;border-left:3px solid var(--bx)}
+.qui-conclusion p{color:var(--text);font-size:0.95rem;line-height:1.75;margin:0}
+.qui-conclusion strong{color:var(--bx);font-weight:500}
+.qui-conclusion em{font-style:italic;color:var(--bx)}
+.qui-values{display:flex;flex-direction:column;gap:1rem;position:sticky;top:90px}
+.qui-value{background:var(--beige);border:1px solid var(--border);border-radius:16px;padding:1.5rem;transition:all 0.25s}
+.qui-value:hover{background:var(--bx-light);border-color:rgba(139,26,47,0.2);transform:translateX(-3px)}
+.qui-value-num{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:800;color:var(--bx);letter-spacing:-0.02em;line-height:1;margin-bottom:0.4rem}
+.qui-value-label{font-size:0.82rem;color:var(--muted);font-weight:300;line-height:1.5}
+
+/* CONTACT COMPACT */
+.contact-compact{background:var(--bx);padding:4rem 3rem}
+.contact-compact-inner{display:grid;grid-template-columns:280px 1fr;gap:4rem;align-items:start;max-width:1100px;margin:0 auto}
+.contact-compact-left h2{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:800;color:#fff;letter-spacing:-0.02em;line-height:1.15;margin-bottom:0.6rem;margin-top:0.4rem}
+.contact-compact-left p{color:rgba(255,255,255,0.45);font-size:0.875rem;font-weight:300;line-height:1.65}
+.contact-compact-form{}
+.ccf-row{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:0.75rem}
+.ccf-group{display:flex;flex-direction:column;gap:0.3rem}
+.ccf-group label{font-size:0.68rem;font-weight:500;color:rgba(255,255,255,0.35);letter-spacing:0.1em;text-transform:uppercase}
+.ccf-group input,.ccf-group select,.ccf-group textarea{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:0.65rem 0.9rem;font-size:0.85rem;font-family:'DM Sans',sans-serif;color:#fff;outline:none;transition:all 0.2s;width:100%}
+.ccf-group input::placeholder,.ccf-group textarea::placeholder{color:rgba(255,255,255,0.22)}
+.ccf-group input:focus,.ccf-group select:focus,.ccf-group textarea:focus{border-color:rgba(255,255,255,0.3);background:rgba(255,255,255,0.09)}
+.ccf-group select{appearance:none;cursor:pointer;color:rgba(255,255,255,0.7)}
+.ccf-group select option{color:var(--text);background:#fff}
+.ccf-group textarea{resize:none;height:70px;font-size:0.85rem}
+.ccf-submit{margin-top:0.75rem;background:var(--bx);color:#fff;padding:0.7rem 1.8rem;border-radius:100px;font-weight:500;font-size:0.875rem;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all 0.25s;box-shadow:0 4px 14px rgba(139,26,47,0.35)}
+.ccf-submit:hover{background:var(--bx-mid);transform:translateY(-1px);box-shadow:0 6px 20px rgba(139,26,47,0.45)}
+
+/* FAQ */
+.faq{padding:6rem 3rem;background:linear-gradient(160deg,#fff 0%,#F9F5F1 50%,#f2ece6 100%);position:relative;overflow:hidden}
+.faq::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(139,26,47,0.04) 0%,transparent 70%);pointer-events:none}
+.faq::after{content:'';position:absolute;bottom:-150px;left:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(139,26,47,0.03) 0%,transparent 70%);pointer-events:none}
+.faq-grid{max-width:800px;margin:3rem auto 0;display:flex;flex-direction:column;gap:0;position:relative;z-index:1}
+.faq-item{border-bottom:1px solid rgba(139,26,47,0.1);overflow:hidden;transition:background 0.3s;border-radius:4px;padding:0 0.5rem;margin:0 -0.5rem}
+.faq-item:first-child{border-top:1px solid rgba(139,26,47,0.1)}
+.faq-item.open{background:linear-gradient(135deg,rgba(139,26,47,0.03),rgba(139,26,47,0.01))}
+.faq-question{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0;cursor:pointer;gap:1rem;transition:color 0.2s}
+.faq-question:hover{color:var(--bx)}
+.faq-question h3{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;letter-spacing:-0.01em;line-height:1.4;flex:1;transition:color 0.25s}
+.faq-item.open .faq-question h3{color:var(--bx)}
+.faq-icon{width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(139,26,47,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.3s;color:var(--muted);background:rgba(139,26,47,0.03)}
+.faq-icon svg{width:14px;height:14px;transition:transform 0.3s;stroke:currentColor;fill:none;stroke-width:2}
+.faq-item.open .faq-icon{background:var(--bx);border-color:var(--bx);color:#fff;box-shadow:0 4px 12px rgba(139,26,47,0.3)}
+.faq-item.open .faq-icon svg{transform:rotate(45deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.faq-answer p{color:var(--muted);font-size:0.9rem;font-weight:300;line-height:1.75;padding-bottom:1.5rem;padding-right:2rem;border-left:2px solid rgba(139,26,47,0.2);padding-left:1rem;margin-left:0.25rem}
+.faq-answer p strong{color:var(--bx);font-weight:500}
+.faq-item.open .faq-answer{max-height:300px}
+
+/* ILLUSTRATIONS */
+.hero-illustration{margin-top:3rem;max-width:720px;margin-left:auto;margin-right:auto;opacity:0.9}
+.exp-illustration{margin-top:1.25rem;border-radius:10px;overflow:hidden}
+
+
+
+/* SCROLL PROGRESS BAR */
+.progress-bar{position:fixed;top:0;left:0;height:2.5px;background:linear-gradient(90deg,var(--bx),var(--bx-mid));width:0%;z-index:9999;transition:width 0.1s linear;border-radius:0 2px 2px 0}
+
+/* FLOATING BUTTON */
+.float-btn{position:fixed;bottom:2rem;right:2rem;z-index:500;display:flex;flex-direction:column;align-items:flex-end;gap:0.5rem}
+.float-contact{background:var(--bx);color:#fff;padding:0.75rem 1.25rem;border-radius:100px;font-size:0.85rem;font-weight:500;text-decoration:none;display:flex;align-items:center;gap:0.5rem;box-shadow:0 8px 28px rgba(139,26,47,0.35);transition:all 0.25s;white-space:nowrap;font-family:'DM Sans',sans-serif}
+.float-contact:hover{background:var(--bx-mid);box-shadow:0 12px 36px rgba(139,26,47,0.5);transform:translateY(-2px)}
+.float-contact svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
+.float-pulse{width:44px;height:44px;border-radius:50%;background:var(--bx);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(139,26,47,0.35);transition:all 0.25s;position:relative}
+.float-pulse::before{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(139,26,47,0.3);animation:pulse 2s ease infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:1}100%{transform:scale(1.5);opacity:0}}
+.float-pulse svg{width:20px;height:20px;fill:#fff}
+.float-label{background:var(--dark);color:#fff;padding:0.4rem 0.8rem;border-radius:6px;font-size:0.75rem;font-weight:400;font-family:'DM Sans',sans-serif;opacity:0;transform:translateX(8px);transition:all 0.2s;pointer-events:none;white-space:nowrap}
+.float-btn:hover .float-label{opacity:1;transform:translateX(0)}
+
+/* TEXT ANIMATION */
+.hero-word{display:inline-block;vertical-align:bottom}
+.hero-word-inner{display:inline-block}
+
+/* REASSURANCE BAND */
+.reassurance{padding:0;overflow:hidden;border-top:1px solid rgba(139,26,47,0.1);border-bottom:1px solid rgba(139,26,47,0.1);background:linear-gradient(90deg,#fff,var(--beige),#fff)}
+.reassurance-track{display:flex;gap:0;animation:reassure 20s linear infinite;width:max-content;padding:1rem 0}
+.reassurance:hover .reassurance-track{animation-play-state:paused}
+@keyframes reassure{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.reassurance-item{display:flex;align-items:center;gap:0.6rem;padding:0 2.5rem;white-space:nowrap;font-size:0.82rem;font-weight:400;color:var(--muted);letter-spacing:0.02em}
+.reassurance-item strong{color:var(--bx);font-weight:500;font-size:0.82rem}
+.reassurance-dot{width:4px;height:4px;border-radius:50%;background:var(--bx);opacity:0.4;flex-shrink:0}
+
+/* SCROLL ANIMATIONS */
+.fade-in{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease,transform 0.7s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+.fade-in:nth-child(2){transition-delay:0.1s}
+.fade-in:nth-child(3){transition-delay:0.2s}
+
+/* HAMBURGER */
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:0.4rem}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:72px;left:0;right:0;background:var(--dark);z-index:99;flex-direction:column;padding:1.25rem 1.5rem;gap:0;border-bottom:1px solid rgba(255,255,255,0.08)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.9rem;letter-spacing:0.05em;text-transform:uppercase;padding:0.9rem 0;border-bottom:1px solid rgba(255,255,255,0.06);transition:color 0.2s}
+.mobile-menu a:hover{color:#fff}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-cta{background:var(--bx);color:#fff !important;text-align:center;border-radius:8px;padding:0.85rem !important;margin-top:0.75rem;border:none !important;font-weight:500}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  /* NAV */
+  nav{padding:0 1.25rem}
+  .nav-links{display:none}
+  .nav-cta{display:none}
+  .hamburger{display:flex}
+
+  /* HERO */
+  .hero{padding:7rem 1.5rem 3rem}
+  .hero h1{font-size:2.2rem;letter-spacing:-0.02em}
+  .hero p{font-size:0.95rem}
+  .hero-btn{padding:0.8rem 1.8rem;font-size:0.9rem}
+  .hero-btn-outline{padding:0.8rem 1.8rem;font-size:0.9rem}
+  .hero-illustration{display:none}
+  .hero-actions{flex-direction:column;align-items:center;gap:0.75rem}
+
+  /* MARQUEE */
+  .marquee-wrap{padding:0.9rem 0}
+
+  /* STATS */
+  .stats{padding:2.5rem 1.5rem}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:0}
+  .stat{padding:1.25rem 1rem;border-right:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .stat:nth-child(2){border-right:none}
+  .stat:nth-child(3){border-bottom:none}
+  .stat:nth-child(4){border-right:none;border-bottom:none}
+  .stat-num{font-size:2rem}
+
+  /* REASSURANCE */
+  .reassurance-item{padding:0 1.5rem;font-size:0.78rem}
+
+  /* QUI SOMMES NOUS */
+  .qui-sommes{padding:3.5rem 1.5rem}
+  .qui-content{grid-template-columns:1fr;gap:2rem}
+  .qui-values{position:static;flex-direction:row;flex-wrap:wrap;gap:0.75rem}
+  .qui-value{flex:1;min-width:calc(50% - 0.375rem)}
+  .qui-value-num{font-size:1.8rem}
+
+  /* POURQUOI */
+  .pourquoi{padding:3.5rem 1.5rem}
+  .pourquoi-inner{grid-template-columns:1fr;gap:2rem}
+  .pourquoi-right{padding:1.75rem}
+
+  /* ACCOMPAGNEMENT */
+  .accompagnement{padding:3.5rem 1.5rem}
+  .acc-grid{grid-template-columns:1fr;gap:1rem;max-width:100%}
+
+  /* EXPERTISES */
+  .expertises{padding:3.5rem 1.5rem}
+  .exp-tabs{gap:0.4rem}
+  .exp-tab{font-size:0.78rem;padding:0.5rem 0.9rem}
+  .exp-content.active{grid-template-columns:1fr;gap:2rem}
+  .exp-right{order:-1}
+  .exp-stat{font-size:2.2rem}
+
+  /* METHODE */
+  .methode{padding:3.5rem 1.5rem}
+  .step{gap:1.5rem;padding:1.75rem 0}
+  .step-num{font-size:2.5rem;min-width:50px}
+
+  /* MARKETPLACES */
+  .marketplaces{padding:3.5rem 1.5rem}
+  .marketplaces > div{grid-template-columns:1fr;gap:1.5rem}
+  .mp-grid{gap:0.6rem}
+  .mp-badge{padding:0.55rem 1rem;font-size:0.8rem}
+  .mp-tooltip{display:none}
+
+  /* FAQ */
+  .faq{padding:3.5rem 1.5rem}
+  .faq-question h3{font-size:0.92rem}
+
+  /* CONTACT COMPACT */
+  .contact-compact{padding:3rem 1.5rem}
+  .contact-compact-inner{grid-template-columns:1fr;gap:2rem}
+  .ccf-row{grid-template-columns:1fr 1fr;gap:0.65rem}
+
+  /* FOOTER */
+  footer{padding:3rem 1.5rem 0}
+  .footer-main{grid-template-columns:1fr;gap:2.5rem}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:0.5rem;padding:1.25rem 0}
+
+  /* FLOAT BTN */
+  .float-btn{bottom:1.25rem;right:1.25rem}
+
+  /* SECTION PADDING */
+  .qui-sommes,.pourquoi,.accompagnement,.expertises,.methode,.marketplaces,.faq{padding-left:1.5rem;padding-right:1.5rem}
+
+  /* CTA SECTION */
+  .cta-final{margin:1.5rem;padding:3rem 1.5rem}
+  .cta-final h2{font-size:1.8rem}
+  .form-row{grid-template-columns:1fr}
+  .contact-compact-inner{gap:1.5rem}
+  .ccf-row{grid-template-columns:1fr}
+}
+
+@media (max-width: 480px) {
+  .hero h1{font-size:1.85rem}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .qui-values{flex-direction:column}
+  .qui-value{min-width:100%}
+  .ccf-row{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<!-- Formulaire caché pour détection Netlify -->
+<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="text" name="prenom">
+  <input type="text" name="nom">
+  <input type="email" name="email">
+  <input type="text" name="marketplace">
+  <textarea name="message"></textarea>
+</form>
+
+<div class="progress-bar" id="progressBar"></div>
+<div class="float-btn">
+  <div class="float-label">Nous contacter</div>
+  <a href="#contact" class="float-pulse" aria-label="Contact">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+  </a>
+</div>
+
+<nav>
+  <a href="#" class="logo">Zendor<span>.</span></a>
+  <ul class="nav-links">
+    <li class="nav-dropdown">
+      <a href="#expertises">Nos expertises</a>
+      <div class="dropdown-menu">
+        <a href="javascript:void(0)" onclick="goToTab('developpement')">Développement commercial</a>
+        <a href="javascript:void(0)" onclick="goToTab('strategie')">Stratégie &amp; Conseil</a>
+        <a href="javascript:void(0)" onclick="goToTab('gestion')">Gestion Marketplace</a>
+        <a href="javascript:void(0)" onclick="goToTab('publicite')">Publicité</a>
+        <a href="javascript:void(0)" onclick="goToTab('formation')">Formation</a>
+      </div>
+    </li>
+    <li><a href="#marketplaces">Marketplaces</a></li>
+    <li><a href="#methode">Notre méthode</a></li>
+    <li><a href="#qui-sommes-nous">Qui sommes-nous</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Contactez-nous</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag">Agence marketplace opérationnelle</div>
+  <h1>Boostez vos profits sur <em><span class="hero-word"><span class="hero-word-inner" id="animated-word">les Marketplaces</span></span></em></h1>
+  <p>Zendor prend en charge l'intégralité de l'opérationnel vendeur sur les grandes places de marché — pour que vous puissiez vous concentrer sur votre croissance.</p>
+  <a href="#contact" class="hero-btn">Démarrer un projet</a>
+  <div class="hero-illustration">
+    <svg width="100%" viewBox="0 0 680 220" role="img">
+      <title>Réseau de marketplaces interconnectées</title>
+      <desc>Illustration abstraite représentant un réseau de nœuds connectés symbolisant les marketplaces</desc>
+      <line x1="340" y1="110" x2="160" y2="55" stroke="#8B1A2F" stroke-width="0.8" stroke-opacity="0.2"/>
+      <line x1="340" y1="110" x2="520" y2="55" stroke="#8B1A2F" stroke-width="0.8" stroke-opacity="0.2"/>
+      <line x1="340" y1="110" x2="100" y2="145" stroke="#8B1A2F" stroke-width="0.8" stroke-opacity="0.18"/>
+      <line x1="340" y1="110" x2="580" y2="145" stroke="#8B1A2F" stroke-width="0.8" stroke-opacity="0.18"/>
+      <line x1="340" y1="110" x2="240" y2="185" stroke="#8B1A2F" stroke-width="0.8" stroke-opacity="0.15"/>
+      <line x1="340" y1="110" x2="450" y2="188" stroke="#8B1A2F" stroke-width="0.8" stroke-opacity="0.15"/>
+      <line x1="160" y1="55" x2="100" y2="145" stroke="#8B1A2F" stroke-width="0.5" stroke-opacity="0.1"/>
+      <line x1="520" y1="55" x2="580" y2="145" stroke="#8B1A2F" stroke-width="0.5" stroke-opacity="0.1"/>
+      <line x1="100" y1="145" x2="240" y2="185" stroke="#8B1A2F" stroke-width="0.5" stroke-opacity="0.1"/>
+      <line x1="580" y1="145" x2="450" y2="188" stroke="#8B1A2F" stroke-width="0.5" stroke-opacity="0.1"/>
+      <circle cx="60" cy="75" r="5" fill="#8B1A2F" fill-opacity="0.1"/>
+      <circle cx="620" cy="75" r="5" fill="#8B1A2F" fill-opacity="0.1"/>
+      <circle cx="160" cy="55" r="28" fill="#f5eced" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.35"/>
+      <text x="160" y="51" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9" fill="#8B1A2F" font-weight="500">Amazon</text>
+      <text x="160" y="63" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7.5" fill="#8B1A2F" fill-opacity="0.6">200M/mois</text>
+      <circle cx="520" cy="55" r="28" fill="#f5eced" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.35"/>
+      <text x="520" y="51" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9" fill="#8B1A2F" font-weight="500">Zalando</text>
+      <text x="520" y="63" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7.5" fill="#8B1A2F" fill-opacity="0.6">100M/mois</text>
+      <circle cx="100" cy="145" r="22" fill="#f5eced" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.3"/>
+      <text x="100" y="142" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" fill="#8B1A2F" font-weight="500">Cdiscount</text>
+      <text x="100" y="153" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7" fill="#8B1A2F" fill-opacity="0.6">14M/mois</text>
+      <circle cx="580" cy="145" r="22" fill="#f5eced" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.3"/>
+      <text x="580" y="142" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" fill="#8B1A2F" font-weight="500">Fnac/Darty</text>
+      <text x="580" y="153" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7" fill="#8B1A2F" fill-opacity="0.6">20M/mois</text>
+      <circle cx="240" cy="185" r="20" fill="#f5eced" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.25"/>
+      <text x="240" y="182" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7.5" fill="#8B1A2F" font-weight="500">ManoMano</text>
+      <text x="240" y="193" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7" fill="#8B1A2F" fill-opacity="0.6">25M/mois</text>
+      <circle cx="450" cy="188" r="20" fill="#f5eced" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.25"/>
+      <text x="450" y="185" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7.5" fill="#8B1A2F" font-weight="500">La Redoute</text>
+      <text x="450" y="196" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7" fill="#8B1A2F" fill-opacity="0.6">10M/mois</text>
+      <circle cx="340" cy="110" r="40" fill="#8B1A2F" fill-opacity="0.05" stroke="#8B1A2F" stroke-width="1.5" stroke-opacity="0.4"/>
+      <circle cx="340" cy="110" r="28" fill="#8B1A2F"/>
+      <text x="340" y="106" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#fff" font-weight="500">Zendor</text>
+      <text x="340" y="119" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">Hub central</text>
+    </svg>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee">
+    <span class="mp">Amazon</span><span class="dot">·</span>
+    <span class="mp">Cdiscount</span><span class="dot">·</span>
+    <span class="mp">Fnac / Darty</span><span class="dot">·</span>
+    <span class="mp">Zalando</span><span class="dot">·</span>
+    <span class="mp">ManoMano</span><span class="dot">·</span>
+    <span class="mp">Leroy Merlin</span><span class="dot">·</span>
+    <span class="mp">La Redoute</span><span class="dot">·</span>
+    <span class="mp">Rakuten</span><span class="dot">·</span>
+    <span class="mp">Back Market</span><span class="dot">·</span>
+    <span class="mp">Veepee</span><span class="dot">·</span>
+    <span class="mp">eBay</span><span class="dot">·</span>
+    <span class="mp">Amazon</span><span class="dot">·</span>
+    <span class="mp">Cdiscount</span><span class="dot">·</span>
+    <span class="mp">Fnac / Darty</span><span class="dot">·</span>
+    <span class="mp">Zalando</span><span class="dot">·</span>
+    <span class="mp">ManoMano</span><span class="dot">·</span>
+    <span class="mp">Leroy Merlin</span><span class="dot">·</span>
+    <span class="mp">La Redoute</span><span class="dot">·</span>
+    <span class="mp">Rakuten</span><span class="dot">·</span>
+    <span class="mp">Back Market</span><span class="dot">·</span>
+    <span class="mp">Veepee</span><span class="dot">·</span>
+    <span class="mp">eBay</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="stats fade-in" id="stats-section">
+  <div class="stats-grid">
+    <div class="stat">
+      <div class="stat-num counter" data-target="50" data-prefix="+" data-suffix="">+50</div>
+      <div class="stat-label">vendeurs accompagnés sur les marketplaces</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num counter" data-target="15" data-prefix="+" data-suffix="">+15</div>
+      <div class="stat-label">marketplaces maîtrisées, France &amp; Europe</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num counter" data-target="8" data-prefix="+" data-suffix="h">+8h</div>
+      <div class="stat-label">de temps économisé par semaine pour nos clients</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num counter" data-target="100" data-prefix="" data-suffix="%">100%</div>
+      <div class="stat-label">opérationnel externalisé et géré par Zendor</div>
+    </div>
+  </div>
+</section>
+
+<!-- QUI SOMMES NOUS -->
+<section class="qui-sommes fade-in" id="qui-sommes-nous">
+  <div class="section-tag">Qui sommes-nous</div>
+  <h2>Nés sur le terrain,<br>construits pour les vendeurs.</h2>
+  <div class="qui-content">
+    <div class="qui-text">
+      <p>Zendor est né d'un constat simple, mais puissant. Forts de leur expérience en tant qu'<strong>Account Managers côté opérateurs marketplaces, où nous avons accompagné plus de 300 vendeurs chacun</strong>, nous avons observé de l'intérieur les mêmes blocages revenir, inlassablement, quelle que soit la taille des entreprises.</p>
+      <p>Les 3 problématiques récurrentes que nous constatons :</p>
+      <div class="qui-problems">
+        <div class="qui-problem">
+          <div class="qui-problem-icon">01</div>
+          <div>
+            <h4>Manque de connaissances</h4>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:0.3rem;margin-top:0.4rem">
+              <li style="font-size:0.85rem;color:var(--muted);font-weight:300;display:flex;gap:0.5rem"><span style="color:var(--bx);flex-shrink:0">→</span>Algorithmes complexes et propres à chaque marketplace</li>
+              <li style="font-size:0.85rem;color:var(--muted);font-weight:300;display:flex;gap:0.5rem"><span style="color:var(--bx);flex-shrink:0">→</span>Règles de Buy Box opaques et changeantes</li>
+              <li style="font-size:0.85rem;color:var(--muted);font-weight:300;display:flex;gap:0.5rem"><span style="color:var(--bx);flex-shrink:0">→</span>Maîtrise de Mirakl, Amazon Seller Central et autres outils</li>
+            </ul>
+          </div>
+        </div>
+        <div class="qui-problem">
+          <div class="qui-problem-icon">02</div>
+          <div>
+            <h4>Manque de temps</h4>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:0.3rem;margin-top:0.4rem">
+              <li style="font-size:0.85rem;color:var(--muted);font-weight:300;display:flex;gap:0.5rem"><span style="color:var(--bx);flex-shrink:0">→</span>Enrichissement et optimisation des fiches produits</li>
+              <li style="font-size:0.85rem;color:var(--muted);font-weight:300;display:flex;gap:0.5rem"><span style="color:var(--bx);flex-shrink:0">→</span>Synchronisation des flux et gestion des stocks</li>
+              <li style="font-size:0.85rem;color:var(--muted);font-weight:300;display:flex;gap:0.5rem"><span style="color:var(--bx);flex-shrink:0">→</span>Négociations avec les Account Managers des plateformes</li>
+              <li style="font-size:0.85rem;color:var(--muted);font-weight:300;display:flex;gap:0.5rem"><span style="color:var(--bx);flex-shrink:0">→</span>Gestion du SAV et ouverture de nouvelles marketplaces</li>
+            </ul>
+          </div>
+        </div>
+        <div class="qui-problem">
+          <div class="qui-problem-icon">03</div>
+          <div>
+            <h4>Manque de vision</h4>
+            <p>Le paysage des marketplaces évolue vite. TikTok Shop, nouvelles plateformes européennes, opportunités de distribution… Difficile de rester à la page quand on gère l'opérationnel au quotidien.</p>
+          </div>
+        </div>
+      </div>
+      <div class="qui-conclusion">
+        <p>C'est sur ce constat qu'est née <strong>Zendor</strong> — une structure jeune, innovante et à taille humaine, construite autour de trois mots d'ordre : <em>l'efficience, la proximité vendeur et la fiabilité.</em></p>
+      </div>
+    </div>
+    <div class="qui-values">
+      <div class="qui-value">
+        <div class="qui-value-num">+300</div>
+        <div class="qui-value-label">vendeurs accompagnés par chacun de nos fondateurs côté opérateurs</div>
+      </div>
+      <div class="qui-value">
+        <div class="qui-value-num">100%</div>
+        <div class="qui-value-label">terrain — nos insights viennent de l'intérieur des marketplaces</div>
+      </div>
+      <div class="qui-value">
+        <div class="qui-value-num">3</div>
+        <div class="qui-value-label">valeurs fondatrices : efficience, proximité, fiabilité</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REASSURANCE -->
+<div class="reassurance">
+  <div class="reassurance-track">
+    <div class="reassurance-item"><strong>Réponse sous 24h</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Sans engagement</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Expertise multi-marketplaces</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Équipe dédiée</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Audit gratuit</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>France &amp; Europe</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Gestion de A à Z</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Réponse sous 24h</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Sans engagement</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Expertise multi-marketplaces</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Équipe dédiée</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Audit gratuit</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>France &amp; Europe</strong></div>
+    <div class="reassurance-dot"></div>
+    <div class="reassurance-item"><strong>Gestion de A à Z</strong></div>
+    <div class="reassurance-dot"></div>
+  </div>
+</div>
+
+<!-- POURQUOI -->
+<section class="pourquoi fade-in">
+  <div class="pourquoi-inner">
+    <div class="pourquoi-left">
+      <div class="section-tag">Pourquoi Zendor ?</div>
+      <h2>Bénéficiez de l'expertise des <strong>meilleurs experts Marketplace</strong> du marché.</h2>
+      <div class="pill-list">
+        <div class="pill">Une équipe dédiée, extension de vos équipes internes</div>
+        <div class="pill">Gestion complète de A à Z, du catalogue au SAV</div>
+        <div class="pill">Résultats mesurables dès les premiers mois</div>
+        <div class="pill">Expertise multi-marketplaces en Europe</div>
+      </div>
+      <a href="#contact" class="pourquoi-btn">Échanger avec un expert</a>
+    </div>
+    <div class="pourquoi-right">
+      <div class="section-tag">Notre engagement</div>
+      <h3>Nous devenons l'extension opérationnelle de vos équipes marketplace.</h3>
+      <div style="height:1px;background:var(--border);margin:1.25rem 0"></div>
+      <p>Que vous débutiez sur les marketplaces ou que vous cherchiez à optimiser votre présence existante, Zendor construit avec vous une stratégie sur mesure, alignée sur vos objectifs business et votre rentabilité.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACCOMPAGNEMENT -->
+<section class="accompagnement fade-in" id="accompagnement">
+  <div class="section-header">
+    <div class="section-tag" style="justify-content:center">Nous accompagnons</div>
+    <h2>Débutant ou confirmé,<br>nous gérons tout pour vous.</h2>
+    <p>Que vous soyez nouveau sur les marketplaces ou déjà actif, Zendor s'adapte à votre situation.</p>
+  </div>
+  <div class="acc-grid">
+    <div class="acc-card">
+      <div class="acc-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3>Vous débutez sur les marketplaces</h3>
+      <p>Nous gérons votre onboarding complet : création de vos comptes vendeurs, sélection des meilleures plateformes pour votre activité, mise en ligne de votre catalogue et premières optimisations. Vous partez du bon pied, sans prise de tête.</p>
+    </div>
+    <div class="acc-card">
+      <div class="acc-icon">
+        <svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+      </div>
+      <h3>Vous êtes déjà présent sur les marketplaces</h3>
+      <p>Nous prenons en charge et optimisons votre gestion opérationnelle existante : catalogue, flux, publicité, logistique et SAV. Notre objectif : booster vos performances et votre rentabilité sur chaque canal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISES -->
+<section class="expertises fade-in" id="expertises">
+  <div class="section-tag">Nos expertises</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:0.75rem">Notre expertise Marketplace fait notre force.</h2>
+  <p style="color:var(--muted);font-size:0.95rem;font-weight:300;max-width:560px;line-height:1.7;margin-bottom:2.5rem">Profitez de la meilleure expérience Marketplace pour vous garantir une performance rentable et une expansion efficace.</p>
+
+  <div class="exp-tabs">
+    <button class="exp-tab active" onclick="showTab(event,'strategie')">Stratégie & Conseil</button>
+    <button class="exp-tab" onclick="showTab(event,'gestion')">Gestion Marketplace</button>
+    <button class="exp-tab" onclick="showTab(event,'publicite')">Publicité</button>
+    <button class="exp-tab" onclick="showTab(event,'formation')">Formation</button>
+    <button class="exp-tab" onclick="showTab(event,'developpement')">Développement commercial</button>
+  </div>
+
+  <div class="exp-content active" id="tab-strategie">
+    <div class="exp-left">
+      <h3>Stratégie & Conseil</h3>
+      <p>Nos équipes réalisent des études stratégiques en amont de votre lancement Marketplace pour valider l'organisation technique et vos opportunités business.</p>
+      <ul class="exp-list">
+        <li>Étude de marché et analyse concurrentielle</li>
+        <li>Construction P&L et modélisation financière</li>
+        <li>Audit catalogue et recommandations produits</li>
+        <li>Identification des meilleures marketplaces pour votre activité</li>
+        <li>Définition de la roadmap marketplace sur mesure</li>
+      </ul>
+      <a href="#contact" class="exp-link">Parler à un expert →</a>
+    </div>
+    <div class="exp-right">
+      <div class="exp-stat">+40%</div>
+      <div class="exp-stat-label">de croissance moyenne dès la première année</div>
+      <div class="exp-divider"></div>
+      <p style="font-size:0.9rem;color:var(--muted);font-weight:300;line-height:1.7">Chaque stratégie est construite sur mesure, en fonction de votre marché, votre catalogue et vos ambitions de croissance.</p>
+    </div>
+  </div>
+
+  <div class="exp-content" id="tab-gestion">
+    <div class="exp-left">
+      <h3>Gestion Marketplace</h3>
+      <p>Nos équipes vous accompagnent sur toute la chaîne de valeur de la gestion Marketplace, de la structuration du catalogue jusqu'au service client.</p>
+      <ul class="exp-list">
+        <li>Création et optimisation de votre catalogue produits</li>
+        <li>Synchronisation des flux stocks et prix en temps réel</li>
+        <li>Gestion des campagnes marketing et promotions</li>
+        <li>Prise en charge de la logistique et des retours</li>
+        <li>Traitement du service client et des litiges</li>
+        <li>Onboarding sur de nouvelles marketplaces</li>
+      </ul>
+      <a href="#contact" class="exp-link">En savoir plus →</a>
+    </div>
+    <div class="exp-right">
+      <div class="exp-stat">100%</div>
+      <div class="exp-stat-label">opérationnel pris en charge par Zendor</div>
+      <div class="exp-divider"></div>
+      <p style="font-size:0.9rem;color:var(--muted);font-weight:300;line-height:1.7">Concentrez-vous sur votre cœur de métier. Nous gérons l'intégralité de vos opérations marketplace au quotidien.</p>
+    </div>
+  </div>
+
+  <div class="exp-content" id="tab-publicite">
+    <div class="exp-left">
+      <h3>Publicité Marketplace</h3>
+      <p>Les marketplaces sont devenues des carrefours d'audience incontournables. Nos experts pilotent vos campagnes pour maximiser votre visibilité et votre retour sur investissement.</p>
+      <ul class="exp-list">
+        <li>Gestion des campagnes sponsorisées (Amazon Ads, Criteo…)</li>
+        <li>Stratégie retail media multi-plateformes</li>
+        <li>Optimisation des budgets et du ROI publicitaire</li>
+        <li>Reporting et suivi de performance hebdomadaire</li>
+        <li>Activation des leviers promotionnels (coupons, deals, ventes flash)</li>
+      </ul>
+      <a href="#contact" class="exp-link">Booster mes ventes →</a>
+    </div>
+    <div class="exp-right">
+      <div class="exp-stat">×3</div>
+      <div class="exp-stat-label">de ROI publicitaire moyen pour nos clients</div>
+      <div class="exp-divider"></div>
+      <p style="font-size:0.9rem;color:var(--muted);font-weight:300;line-height:1.7">Nous combinons expertise humaine et pilotage data pour maximiser chaque euro investi en publicité marketplace.</p>
+    </div>
+  </div>
+
+  <div class="exp-content" id="tab-formation">
+    <div class="exp-left">
+      <h3>Formation</h3>
+      <p>Nous intervenons auprès de vos équipes pour les monter en compétences sur les outils et bonnes pratiques des marketplaces, en présentiel ou à distance.</p>
+      <ul class="exp-list">
+        <li>Formation à l'utilisation de Mirakl et ses fonctionnalités avancées</li>
+        <li>Maîtrise des agrégateurs de flux (Lengow, Channable, Shopping Feed…)</li>
+        <li>Bonnes pratiques de gestion catalogue sur les principales plateformes</li>
+        <li>Ateliers sur la stratégie pricing et la Buy Box</li>
+        <li>Formation aux outils publicitaires marketplace (Amazon Ads, Criteo…)</li>
+      </ul>
+      <a href="#contact" class="exp-link">Demander une formation →</a>
+    </div>
+    <div class="exp-right">
+      <div class="exp-stat">Mirakl</div>
+      <div class="exp-stat-label">& agrégateurs de flux — nos domaines d'expertise formation</div>
+      <div class="exp-divider"></div>
+      <p style="font-size:0.9rem;color:var(--muted);font-weight:300;line-height:1.7">Nos formateurs sont des praticiens du terrain, avec des années d'expérience opérationnelle sur les marketplaces européennes.</p>
+    </div>
+  </div>
+
+  <div class="exp-content" id="tab-developpement">
+    <div class="exp-left">
+      <h3>Développement commercial</h3>
+      <p>Nous vous ouvrons les portes de nouvelles marketplaces et gérons l'intégralité de votre développement commercial pour accélérer votre croissance.</p>
+      <ul class="exp-list">
+        <li>Onboarding et intégration sur de nouvelles plateformes</li>
+        <li>Négociation des conditions commerciales avec les marketplaces</li>
+        <li>Gestion des opérations commerciales et temps forts (Black Friday, Soldes…)</li>
+        <li>Pilotage de la stratégie promotionnelle annuelle</li>
+        <li>Expansion sur les marketplaces européennes</li>
+      </ul>
+      <a href="#contact" class="exp-link">Développer mon activité →</a>
+    </div>
+    <div class="exp-right">
+      <div class="exp-stat">+15</div>
+      <div class="exp-stat-label">marketplaces maîtrisées, France &amp; Europe</div>
+      <div class="exp-divider"></div>
+      <p style="font-size:0.9rem;color:var(--muted);font-weight:300;line-height:1.7">De la signature du contrat jusqu'à la gestion des négociations annuelles, Zendor est votre partenaire commercial sur chaque plateforme.</p>
+    </div>
+  </div>
+</section>
+
+<!-- METHODE -->
+<section class="methode fade-in" id="methode">
+  <div style="max-width:800px;margin:0 auto">
+    <div class="section-tag">Notre méthode</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:800;letter-spacing:-0.02em;line-height:1.15">Un accompagnement structuré,<br>dès le jour 1.</h2>
+    <div style="margin-top:2rem">
+      <svg width="100%" viewBox="0 0 680 90" role="img">
+        <title>Les 4 étapes de la méthode Zendor</title>
+        <desc>Timeline des 4 étapes : Audit, Intégration, Gestion, Optimisation</desc>
+        <line x1="80" y1="44" x2="600" y2="44" stroke="#8B1A2F" stroke-width="0.8" stroke-opacity="0.15"/>
+        <line x1="138" y1="44" x2="262" y2="44" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="4,3"/>
+        <line x1="298" y1="44" x2="422" y2="44" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="4,3"/>
+        <line x1="458" y1="44" x2="582" y2="44" stroke="#8B1A2F" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="4,3"/>
+        <circle cx="120" cy="44" r="20" fill="#8B1A2F"/>
+        <text x="120" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" fill="#fff" font-weight="500">01</text>
+        <text x="120" y="75" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9" fill="#8B1A2F" font-weight="500">Audit</text>
+        <circle cx="280" cy="44" r="20" fill="#8B1A2F" fill-opacity="0.7"/>
+        <text x="280" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" fill="#fff" font-weight="500">02</text>
+        <text x="280" y="75" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9" fill="#8B1A2F" font-weight="500">Intégration</text>
+        <circle cx="440" cy="44" r="20" fill="#8B1A2F" fill-opacity="0.45"/>
+        <text x="440" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" fill="#fff" font-weight="500">03</text>
+        <text x="440" y="75" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9" fill="#8B1A2F" font-weight="500">Gestion</text>
+        <circle cx="600" cy="44" r="20" fill="#8B1A2F" fill-opacity="0.25"/>
+        <text x="600" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" fill="#8B1A2F" font-weight="500">04</text>
+        <text x="600" y="75" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9" fill="#8B1A2F" font-weight="500">Optimisation</text>
+      </svg>
+    </div>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-body">
+        <h3>Audit & stratégie</h3>
+        <p>Analyse complète de votre catalogue, de vos marchés cibles et de vos objectifs pour définir la meilleure stratégie marketplace. Nous construisons un P&L réaliste et une roadmap claire.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-body">
+        <h3>Intégration & mise en ligne</h3>
+        <p>Configuration de vos comptes vendeurs, paramétrage des flux et mise en ligne optimisée de l'ensemble de votre catalogue sur les plateformes sélectionnées.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-body">
+        <h3>Gestion opérationnelle quotidienne</h3>
+        <p>Notre équipe prend en charge l'intégralité de l'opérationnel : commandes, stocks, publicité, service client, logistique et négociations commerciales.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-body">
+        <h3>Optimisation continue</h3>
+        <p>Ajustements réguliers des fiches, des prix et des campagnes. Reporting mensuel détaillé. Nous agissons en permanence pour maintenir et améliorer vos performances.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETPLACES -->
+<section class="marketplaces fade-in" id="marketplaces">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-bottom:2.5rem">
+    <div>
+      <div class="section-tag">Nos expertises</div>
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:0.75rem">Les marketplaces que nous maîtrisons.</h2>
+      <p style="color:var(--muted);font-size:0.95rem;font-weight:300;max-width:500px;line-height:1.7">Une présence et une expertise reconnue sur les principales places de marché européennes.</p>
+    </div>
+    <div>
+      <svg width="100%" viewBox="0 0 300 140" role="img">
+        <title>Dashboard marketplaces</title>
+        <rect x="0" y="0" width="300" height="140" rx="10" fill="#fff" stroke="#e8e2db" stroke-width="0.8"/>
+        <rect x="0" y="0" width="300" height="32" rx="10" fill="#8B1A2F" fill-opacity="0.06"/>
+        <rect x="0" y="22" width="300" height="10" fill="#8B1A2F" fill-opacity="0.06"/>
+        <circle cx="18" cy="16" r="4" fill="#8B1A2F" fill-opacity="0.25"/>
+        <circle cx="30" cy="16" r="4" fill="#8B1A2F" fill-opacity="0.15"/>
+        <circle cx="42" cy="16" r="4" fill="#8B1A2F" fill-opacity="0.08"/>
+        <text x="60" y="20" font-family="DM Sans,sans-serif" font-size="7.5" fill="#8B1A2F" fill-opacity="0.5" font-weight="500">PERFORMANCES MARKETPLACES — 2026</text>
+        <rect x="12" y="42" width="80" height="40" rx="6" fill="#F9F5F1" stroke="#e8e2db" stroke-width="0.5"/>
+        <text x="20" y="56" font-family="DM Sans,sans-serif" font-size="7" fill="#8B1A2F" fill-opacity="0.6" font-weight="500">VENDEURS</text>
+        <text x="20" y="72" font-family="DM Sans,sans-serif" font-size="15" fill="#8B1A2F" font-weight="600">+50</text>
+        <rect x="108" y="42" width="80" height="40" rx="6" fill="#F9F5F1" stroke="#e8e2db" stroke-width="0.5"/>
+        <text x="116" y="56" font-family="DM Sans,sans-serif" font-size="7" fill="#8B1A2F" fill-opacity="0.6" font-weight="500">PLATEFORMES</text>
+        <text x="116" y="72" font-family="DM Sans,sans-serif" font-size="15" fill="#8B1A2F" font-weight="600">+15</text>
+        <rect x="204" y="42" width="80" height="40" rx="6" fill="#F9F5F1" stroke="#e8e2db" stroke-width="0.5"/>
+        <text x="212" y="56" font-family="DM Sans,sans-serif" font-size="7" fill="#8B1A2F" fill-opacity="0.6" font-weight="500">GAIN/SEMAINE</text>
+        <text x="212" y="72" font-family="DM Sans,sans-serif" font-size="15" fill="#8B1A2F" font-weight="600">+8h</text>
+        <rect x="12" y="95" width="35" height="30" rx="3" fill="#8B1A2F" fill-opacity="0.7"/>
+        <rect x="52" y="100" width="35" height="25" rx="3" fill="#8B1A2F" fill-opacity="0.5"/>
+        <rect x="92" y="105" width="35" height="20" rx="3" fill="#8B1A2F" fill-opacity="0.35"/>
+        <rect x="132" y="108" width="35" height="17" rx="3" fill="#8B1A2F" fill-opacity="0.25"/>
+        <rect x="172" y="112" width="35" height="13" rx="3" fill="#8B1A2F" fill-opacity="0.18"/>
+        <rect x="212" y="115" width="35" height="10" rx="3" fill="#8B1A2F" fill-opacity="0.12"/>
+        <rect x="252" y="117" width="35" height="8" rx="3" fill="#8B1A2F" fill-opacity="0.08"/>
+        <text x="12" y="135" font-family="DM Sans,sans-serif" font-size="6.5" fill="#8B1A2F" fill-opacity="0.4">Amazon</text>
+        <text x="52" y="135" font-family="DM Sans,sans-serif" font-size="6.5" fill="#8B1A2F" fill-opacity="0.4">Zalando</text>
+        <text x="92" y="135" font-family="DM Sans,sans-serif" font-size="6.5" fill="#8B1A2F" fill-opacity="0.4">Fnac</text>
+        <text x="132" y="135" font-family="DM Sans,sans-serif" font-size="6.5" fill="#8B1A2F" fill-opacity="0.4">Cdiscount</text>
+        <text x="174" y="135" font-family="DM Sans,sans-serif" font-size="6.5" fill="#8B1A2F" fill-opacity="0.4">Mano</text>
+        <text x="212" y="135" font-family="DM Sans,sans-serif" font-size="6.5" fill="#8B1A2F" fill-opacity="0.4">Rakuten</text>
+        <text x="252" y="135" font-family="DM Sans,sans-serif" font-size="6.5" fill="#8B1A2F" fill-opacity="0.4">Autres</text>
+      </svg>
+    </div>
+  </div>
+  <div class="mp-grid">
+    <div class="mp-badge">Amazon
+      <div class="mp-tooltip"><strong>Amazon</strong>Généraliste & multi-catégories. Leader mondial du e-commerce — +200M de visiteurs uniques/mois en Europe.</div>
+    </div>
+    <div class="mp-badge">Cdiscount
+      <div class="mp-tooltip"><strong>Cdiscount</strong>Généraliste, électronique, maison. 2ème marketplace française — ~14M de visiteurs uniques/mois.</div>
+    </div>
+    <div class="mp-badge">Fnac / Darty
+      <div class="mp-tooltip"><strong>Fnac / Darty</strong>Culture, high-tech & électroménager. ~20M de visiteurs uniques/mois, clientèle urbaine et prescriptrice.</div>
+    </div>
+    <div class="mp-badge">Zalando
+      <div class="mp-tooltip"><strong>Zalando</strong>Mode, chaussures & accessoires. Leader européen de la mode en ligne — ~100M de visiteurs/mois en Europe.</div>
+    </div>
+    <div class="mp-badge">ManoMano
+      <div class="mp-tooltip"><strong>ManoMano</strong>Bricolage, jardinage & outillage. Spécialiste européen du DIY — ~25M de visiteurs/mois.</div>
+    </div>
+    <div class="mp-badge">Leroy Merlin
+      <div class="mp-tooltip"><strong>Leroy Merlin</strong>Bricolage, décoration & maison. ~15M de visiteurs uniques/mois, forte intention d'achat projet.</div>
+    </div>
+    <div class="mp-badge">La Redoute
+      <div class="mp-tooltip"><strong>La Redoute</strong>Mode, maison & décoration. ~10M de visiteurs uniques/mois, cible CSP+ féminine.</div>
+    </div>
+    <div class="mp-badge">Rakuten
+      <div class="mp-tooltip"><strong>Rakuten</strong>Généraliste avec programme fidélité. ~8M de visiteurs/mois, fort taux de réachat grâce au cashback.</div>
+    </div>
+    <div class="mp-badge">Back Market
+      <div class="mp-tooltip"><strong>Back Market</strong>Reconditionné & seconde vie. Leader mondial du reconditionné — ~6M de visiteurs/mois en France.</div>
+    </div>
+    <div class="mp-badge">Veepee
+      <div class="mp-tooltip"><strong>Veepee</strong>Ventes privées & déstockage. ~6M de membres actifs en France, idéal pour écouler des stocks.</div>
+    </div>
+    <div class="mp-badge">eBay
+      <div class="mp-tooltip"><strong>eBay</strong>Généraliste, neuf & occasion. ~15M de visiteurs/mois en France, fort sur l'électronique et le collectible.</div>
+    </div>
+    <div class="mp-badge">Mirakl
+      <div class="mp-tooltip"><strong>Mirakl</strong>Solution SaaS marketplace. Plateforme technique qui propulse +400 marketplaces en Europe.</div>
+    </div>
+    <div class="mp-badge">TikTok Shop
+      <div class="mp-tooltip"><strong>TikTok Shop</strong>Social commerce & tendances. En forte croissance — des millions d'acheteurs via le contenu vidéo.</div>
+    </div>
+    <div class="mp-badge">Carrefour
+      <div class="mp-tooltip"><strong>Carrefour</strong>Alimentaire, maison & multimédia. ~25M de visiteurs/mois, forte notoriété et trafic qualifié.</div>
+    </div>
+    <div class="mp-badge">Leclerc
+      <div class="mp-tooltip"><strong>Leclerc</strong>Grande distribution & prix bas. ~20M de visiteurs/mois, très prisé pour les produits du quotidien.</div>
+    </div>
+    <div class="mp-badge">Rue du Commerce
+      <div class="mp-tooltip"><strong>Rue du Commerce</strong>High-tech, informatique & électronique. ~5M de visiteurs/mois, clientèle technophile et comparatrice.</div>
+    </div>
+    <div class="mp-badge">Cultura
+      <div class="mp-tooltip"><strong>Cultura</strong>Culture, loisirs créatifs & jeux. ~4M de visiteurs/mois, idéal pour produits culturels et créatifs.</div>
+    </div>
+    <div class="mp-badge">+ autres</div>
+  </div>
+</section>
+
+
+
+
+<!-- FAQ -->
+<section class="faq fade-in">
+  <div style="text-align:center;max-width:600px;margin:0 auto;position:relative;z-index:1">
+    <div class="section-tag" style="justify-content:center">Questions fréquentes</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:800;letter-spacing:-0.02em;line-height:1.15">Tout ce que vous voulez savoir avant de vous lancer.</h2>
+    <div style="width:48px;height:3px;background:linear-gradient(90deg,var(--bx),rgba(139,26,47,0.3));border-radius:2px;margin:1.25rem auto 0"></div>
+  </div>
+  <div class="faq-grid">
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <h3>Je n'ai jamais vendu en marketplace. Est-ce que je peux commencer avec Zendor ?</h3>
+        <div class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+      </div>
+      <div class="faq-answer">
+        <p>Absolument. Zendor accompagne aussi bien les vendeurs qui débutent complètement que ceux déjà présents sur les marketplaces. Nous gérons l'intégralité de votre onboarding : création des comptes vendeurs, sélection des meilleures plateformes pour votre activité, mise en ligne du catalogue et premières optimisations. Vous partez du bon pied, sans prise de tête.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <h3>Je ne maîtrise pas encore bien les enjeux des marketplaces. Par où commencer ?</h3>
+        <div class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+      </div>
+      <div class="faq-answer">
+        <p>Zendor vous propose un <strong>audit gratuit en physique ou en visio</strong>, entièrement dédié à comprendre votre situation, votre catalogue et vos objectifs. À l'issue de cet échange, nous vous orientons dans la bonne direction avec une feuille de route claire et des recommandations concrètes — sans jargon inutile.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <h3>Zendor gère-t-il mes négociations commerciales avec les Account Managers des marketplaces ?</h3>
+        <div class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+      </div>
+      <div class="faq-answer">
+        <p>Oui. Grâce à notre connaissance du terrain et de nos anciens rôles côté opérateurs, nous savons exactement comment négocier les meilleures conditions commerciales pour vous. Nous gérons les échanges avec les Account Managers, les opérations commerciales, les temps forts (Black Friday, Soldes…) et les négociations annuelles — de A à Z.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <h3>Zendor peut-il optimiser mes fiches produits ?</h3>
+        <div class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+      </div>
+      <div class="faq-answer">
+        <p>Oui, c'est l'un de nos cœurs de métier. Nous optimisons vos fiches produits pour chaque marketplace : titres, descriptions, mots-clés, visuels, attributs techniques… L'objectif est d'améliorer votre visibilité dans les résultats de recherche et votre taux de conversion.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <h3>Combien coûtent les prestations Zendor ?</h3>
+        <div class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+      </div>
+      <div class="faq-answer">
+        <p>Nous commençons toujours par un <strong>audit gratuit</strong> pour bien comprendre votre situation, vos besoins et vos objectifs. Sur cette base, Zendor construit une proposition sur mesure, adaptée à la taille de votre catalogue, au nombre de marketplaces et aux prestations souhaitées.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <h3>Comment choisir mes prestataires (intégrateurs de flux, transporteurs, outils…) ?</h3>
+        <div class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+      </div>
+      <div class="faq-answer">
+        <p>Grâce à sa <strong>position neutre et indépendante</strong>, Zendor saura vous conseiller les bons partenaires adaptés à vos besoins réels : opérateurs marketplaces, intégrateurs de flux (Lengow, Channable…), services de transport et outils de gestion. Notre seul objectif est votre performance.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <h3>Zendor peut-il gérer mon SAV à ma place ?</h3>
+        <div class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+      </div>
+      <div class="faq-answer">
+        <p>Oui. Zendor s'occupe de répondre à vos clients insatisfaits, de traiter les litiges et de gérer la logistique de retour. Un SAV réactif et bien géré est essentiel pour maintenir un score vendeur élevé et préserver votre référencement sur les plateformes.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT COMPACT -->
+<div class="contact-compact fade-in" id="contact">
+  <div class="contact-compact-inner">
+    <div class="contact-compact-left">
+      <div class="section-tag" style="color:rgba(255,255,255,0.55)">Contact</div>
+      <h2>Prêt à démarrer ?</h2>
+      <p>Notre équipe vous répond sous 24h, sans engagement.</p>
+    </div>
+    <form class="contact-compact-form" name="contact" method="POST" data-netlify="true" action="/success.html">
+      <input type="hidden" name="form-name" value="contact">
+      <input type="hidden" name="bot-field">
+      <div class="ccf-row">
+        <div class="ccf-group">
+          <label>Prénom</label>
+          <input type="text" name="prenom" placeholder="Martin" required>
+        </div>
+        <div class="ccf-group">
+          <label>Nom</label>
+          <input type="text" name="nom" placeholder="Dupont" required>
+        </div>
+        <div class="ccf-group">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="martin@entreprise.com" required>
+        </div>
+        <div class="ccf-group">
+          <label>Marketplace</label>
+          <select name="marketplace">
+            <option value="">Sélectionnez...</option>
+            <option>Amazon</option>
+            <option>Cdiscount</option>
+            <option>Fnac / Darty</option>
+            <option>Zalando</option>
+            <option>ManoMano</option>
+            <option>Autre</option>
+            <option>Plusieurs marketplaces</option>
+            <option>Je débute sur les marketplaces</option>
+          </select>
+        </div>
+      </div>
+      <div class="ccf-group" style="margin-top:0.75rem">
+        <label>Votre projet</label>
+        <textarea name="message" placeholder="Décrivez brièvement votre activité et vos besoins..."></textarea>
+      </div>
+      <button type="submit" class="ccf-submit">Envoyer →</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="footer-logo">Zendor<span>.</span></div>
+      <p class="footer-slogan">Votre partenaire opérationnel sur les marketplaces — de la stratégie à l'exécution, nous gérons tout.</p>
+      <a href="#contact" class="footer-cta">Démarrer un projet</a>
+    </div>
+    <div class="footer-contact-col">
+      <div class="footer-section-title">Contact</div>
+      <div class="footer-contact-list">
+        <a href="mailto:contact@zendor-agency.com" class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          contact@zendor-agency.com
+        </a>
+        <a href="https://www.zendor-agency.com" class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          www.zendor-agency.com
+        </a>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Paris, France
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="footer-section-title">Menu</div>
+      <ul class="footer-nav-list">
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#qui-sommes-nous">Qui sommes-nous</a></li>
+        <li><a href="#expertises">Nos expertises</a></li>
+        <li><a href="#marketplaces">Marketplaces</a></li>
+        <li><a href="#methode">Notre méthode</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Zendor Agency — Tous droits réservés</p>
+    <div class="footer-bottom-links">
+      <a href="#">Mentions légales</a>
+      <a href="#">Politique de confidentialité</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleFaq(el){
+  var item = el.parentElement;
+  var isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+  if(!isOpen) item.classList.add('open');
+}
+function showTab(e, id){
+  if(typeof e === 'string'){id=e;e=null;}
+  document.querySelectorAll('.exp-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.exp-content').forEach(c=>c.classList.remove('active'));
+  var el = document.getElementById('tab-'+id);
+  if(el) el.classList.add('active');
+  document.querySelectorAll('.exp-tab').forEach(t=>{
+    if(t.getAttribute('onclick') && t.getAttribute('onclick').includes("'" + id + "'")) t.classList.add('active');
+  });
+  var section = document.getElementById('expertises');
+  if(section) setTimeout(function(){ section.scrollIntoView({behavior:'smooth'}); }, 50);
+}
+function goToTab(id){
+  showTab(null, id);
+  var section = document.getElementById('expertises');
+  if(section) setTimeout(function(){ section.scrollIntoView({behavior:'smooth'}); }, 50);
+}
+function toggleMenu(){
+  var btn = document.getElementById('hamburger');
+  var menu = document.getElementById('mobile-menu');
+  btn.classList.toggle('open');
+  menu.classList.toggle('open');
+}
+// Close menu on scroll
+window.addEventListener('scroll', function(){
+  document.getElementById('hamburger').classList.remove('open');
+  document.getElementById('mobile-menu').classList.remove('open');
+});
+
+function animateCounter(el){
+  var target = parseInt(el.getAttribute('data-target'));
+  var prefix = el.getAttribute('data-prefix') || '';
+  var suffix = el.getAttribute('data-suffix') || '';
+  var duration = 1800;
+  var start = null;
+  var startVal = 0;
+  function easeOutQuart(t){return 1-(--t)*t*t*t}
+  function step(timestamp){
+    if(!start) start = timestamp;
+    var progress = Math.min((timestamp - start) / duration, 1);
+    var ease = easeOutQuart(progress);
+    var current = Math.floor(ease * (target - startVal) + startVal);
+    el.textContent = prefix + current + suffix;
+    if(progress < 1) requestAnimationFrame(step);
+    else el.textContent = prefix + target + suffix;
+  }
+  requestAnimationFrame(step);
+}
+
+var counterObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      var counters = entry.target.querySelectorAll('.counter');
+      counters.forEach(function(counter){
+        if(!counter.classList.contains('counted')){
+          counter.classList.add('counted');
+          animateCounter(counter);
+        }
+      });
+    }
+  });
+},{threshold:0.3});
+
+var statsSection = document.getElementById('stats-section');
+if(statsSection) counterObserver.observe(statsSection);
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible')}});
+},{threshold:0.1});
+document.querySelectorAll('.fade-in').forEach(el=>observer.observe(el));
+
+// PROGRESS BAR
+window.addEventListener('scroll',function(){
+  var scrollTop = window.scrollY;
+  var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  var progress = (scrollTop/docHeight)*100;
+  document.getElementById('progressBar').style.width = progress+'%';
+});
+
+
+
+// TEXT ANIMATION HERO
+var words = ['les Marketplaces','Amazon','Zalando','Cdiscount','ManoMano','Fnac / Darty','Carrefour','Leclerc','Rue du Commerce','Rakuten','TikTok Shop','Cultura'];
+var wordEl = document.getElementById('animated-word');
+var wordIdx = 0;
+if(wordEl){
+  wordEl.style.display='inline-block';
+  wordEl.style.transition='transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94),opacity 0.6s ease';
+  function changeWord(){
+    wordIdx = (wordIdx+1) % words.length;
+    wordEl.style.transform='translateY(-20px)';
+    wordEl.style.opacity='0';
+    wordEl.style.filter='blur(4px)';
+    setTimeout(function(){
+      wordEl.textContent=words[wordIdx];
+      wordEl.style.transition='none';
+      wordEl.style.transform='translateY(20px)';
+      wordEl.style.opacity='0';
+      wordEl.style.filter='blur(4px)';
+      requestAnimationFrame(function(){
+        requestAnimationFrame(function(){
+          wordEl.style.transition='transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94),opacity 0.7s ease,filter 0.7s ease';
+          wordEl.style.transform='translateY(0)';
+          wordEl.style.opacity='1';
+          wordEl.style.filter='blur(0px)';
+        });
+      });
+    },620);
+  }
+  setInterval(changeWord, 2800);
+}
+</script>
+</body>
+</html>
